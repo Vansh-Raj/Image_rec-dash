@@ -1,0 +1,2 @@
+docker run -p 1000:80 react_fe
+docker run -p 5000:5000 python_backend  
